@@ -1,0 +1,11 @@
+Gemini design-reference call (per the owner's standing rule to consult
+Gemini first when building a game):
+
+- Model: gemini-4-hydrogen via the owner's Gemini connector
+- Prompt: see gemini-prompt-1.txt in this folder (design reference only,
+  explicitly no code requested)
+- Result: the call failed — the connection was closed without a response
+  (http.client.RemoteDisconnected). No design text and no code came back.
+- The game was therefore designed and written entirely by the Muse session
+  that built this repository, by hand, file by file. Nothing from Gemini
+  is in this repository.
